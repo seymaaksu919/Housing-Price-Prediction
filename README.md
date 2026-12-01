@@ -163,6 +163,3 @@ This project helped me gain practical experience in data preprocessing, explorat
 
 ---
 
-<p align="center">
-  <b>Created as a Machine Learning Practice Project</b>
-</p>
